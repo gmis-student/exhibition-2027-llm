@@ -76,3 +76,28 @@ h2 {
 h1 {
   color: #873E64; 
 }
+
+details > summary {
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 25px;
+    padding: 15px;
+    background-color: #FEE3F4;
+    height: auto;
+    width: 65%;
+    max-width: 100%;
+    border: 4px solid #ECC1D4;
+    cursor: pointer;
+}
+
+details > p {
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 25px;
+    padding: 15px;
+    background-color: #FEE3F4;
+    height: auto;
+    width: 65%;
+    max-width: 100%;
+    border: 4px solid #ECC1D4;
+}
